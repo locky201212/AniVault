@@ -2,13 +2,13 @@
 
 <h1 align="center">AniVault for Mac</h1>
 
-<p align="center"><strong>Keep your anime in folders. Pick up where you left off.</strong></p>
+<p align="center">A local anime library and video player for macOS.</p>
 
-<p align="center">Turn a folder on your Mac, SD card or external drive into a browsable anime library.<br>Find a season, check the audio languages and press play. No server or account needed.</p>
+<p align="center">Browse by season, check audio languages before pressing play and resume any episode.<br>Works with folders on a Mac, SD card or external drive. No account or media server required.</p>
 
-<p align="center"><a href="https://github.com/locky201212/AniVault/releases/download/v0.6.2/AniVault-0.6.2-arm64.dmg"><strong>Download for Mac ↓</strong></a> &nbsp; · &nbsp; <a href="https://github.com/locky201212/AniVault/releases/download/v0.6.2/AniVault-Sample.zip">Try two sample clips</a> &nbsp; · &nbsp; <a href="https://github.com/locky201212/AniVault/releases/tag/v0.6.2">Release notes</a></p>
+<p align="center"><a href="https://github.com/locky201212/AniVault/releases/download/v0.6.2/AniVault-0.6.2-arm64.dmg"><strong>Download for Mac ↓</strong></a> &nbsp; · &nbsp; <a href="https://github.com/locky201212/AniVault/releases/download/v0.6.2/AniVault-Sample.zip">Sample library</a> &nbsp; · &nbsp; <a href="https://github.com/locky201212/AniVault/releases/tag/v0.6.2">Release notes</a></p>
 
-<p align="center"><sub>Apple silicon &nbsp; · &nbsp; macOS 14 or later &nbsp; · &nbsp; Public beta 0.6.2 &nbsp; · &nbsp; <a href="#getting-started">Installation notes</a></sub></p>
+<p align="center"><sub>Apple silicon &nbsp; · &nbsp; macOS 14 or later &nbsp; · &nbsp; Public beta 0.6.2 &nbsp; · &nbsp; <a href="#installation">Installation</a></sub></p>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="Library-Night.webp">
@@ -18,50 +18,55 @@
 
 <p align="center"><a href="Library-Day.webp">Day mode with mini player</a> &nbsp; · &nbsp; <a href="Library-Night.webp">Night mode</a></p>
 
-## 41 series. 652 episodes. One SD card.
+## Library and discovery
 
-Take *The Misfit of Demon King Academy* in the library above. There are 37 files across two seasons. One click shows the English and Japanese audio tags and a button to resume episode 3.
+AniVault groups episodes into seasons, even when each season lives in a separate folder. Expand a series to compare seasons, then open a season to play an episode or mark it as watched.
 
-Expand a series to browse individual episodes, filter by genre or press <kbd>⌘</kbd> + <kbd>L</kbd> to jump straight to a title.
-
-- **Sub or dub?** See audio track counts and language tags before you play. Expand a season to spot episodes with different tracks.
-- **Different names for the same show?** Optional MyAnimeList matching adds translated titles, covers, scores and genres. Review uncertain matches yourself.
-- **Already happy with your folders?** Choose **Scan only** to keep them in place. You can preview a new layout later or import ZIPs in the background.
-
-## Keep watching while you browse
-
-The player below and the [daytime library](Library-Day.webp) show the same episode at **09:40**. Click Library and the episode moves into the mini player. Switch audio or subtitles while you browse, then click the picture to jump back in.
-
-[![AniVault playing Season 2, Episode 3 at 09:40 with audio, subtitle and episode controls](Player.webp)](Player.webp)
-
-## Come back tomorrow
-
-| [Home](Home.webp) | [Stats](Stats.webp) |
+| Feature | What it does |
 | --- | --- |
-| [![Home with two Continue watching cards and saved playback times](Home.webp)](Home.webp) | [![Stats with episode progress, watch time and seven milestone badges](Stats.webp)](Stats.webp) |
-| Resume each series at its own timestamp. Taking a break from one? Hide that season and keep your progress. | Track minutes watched, earn seven badges and export your watched titles as a text file. |
+| Audio languages | See track counts and language tags by episode. `2 · EN/JA` indicates two tracks with English and Japanese tags. |
+| MyAnimeList matching | Find shows by English or Japanese title. Add cover art, ratings and genres, review uncertain matches and reuse saved results offline. |
+| Search and filters | Filter by genre, minimum MAL score or watch status. Press <kbd>⌘</kbd> + <kbd>L</kbd> to jump to a series by name. |
+| Library views | Switch between a compact list, detailed rows and a poster grid. Choose light or dark mode, or follow the Mac’s appearance. |
 
-## Getting started
+## Built-in player and mini player
 
-1. [Download the DMG](https://github.com/locky201212/AniVault/releases/download/v0.6.2/AniVault-0.6.2-arm64.dmg), open it and drag AniVault into Applications. Eject the disk image and open AniVault from Applications.
-2. Choose your anime folder and select **Scan only**. Want to explore first? Unzip the [sample library](https://github.com/locky201212/AniVault/releases/download/v0.6.2/AniVault-Sample.zip) and select the AniVault Sample folder. It includes two short clips with test tones and subtitles.
-3. Open Library and choose an episode. For MKV playback, install [VLC 3 for Apple silicon](https://www.videolan.org/vlc/download-macosx.html). The MP4 sample plays using macOS.
+Switch audio tracks and subtitles during playback. Return to the library and the episode continues in the [mini player](Library-Day.webp), with the same track controls available. Double-click the video for full screen.
 
-This beta is locally signed and has no Apple notarisation. macOS may block it. Keep security protections enabled and [check Apple’s guidance](https://support.apple.com/en-au/102445) if you see a warning. Check [Releases](https://github.com/locky201212/AniVault/releases) for updates to this build.
+[![AniVault video player with an episode menu, playback timeline, audio selection and subtitle controls](Player.webp)](Player.webp)
+
+## Continue watching and stats
+
+| [Continue watching](Home.webp) | [Watch history and stats](Stats.webp) |
+| --- | --- |
+| [![Home screen with saved playback positions and Resume buttons](Home.webp)](Home.webp) | [![Statistics showing episode progress, watch time and milestone badges](Stats.webp)](Stats.webp) |
+| Resume from a saved timestamp or start the next unwatched episode. Hide a season from Home without losing its progress. | Track minutes watched, unlock seven milestone badges, rate shows and export watched titles as a text file. |
+
+## File organisation and ZIP imports
+
+- **Scan only** builds a library without moving or renaming files.
+- **Organise** previews folder changes and filename conflicts before moving episodes and matching subtitles. The last move can be undone.
+- **ZIP imports** extract in the background with a progress bar. AniVault verifies the extracted files before moving approved archives to the Trash.
+
+## Installation
+
+1. [Download AniVault for Apple silicon](https://github.com/locky201212/AniVault/releases/download/v0.6.2/AniVault-0.6.2-arm64.dmg). Open the DMG, drag AniVault into Applications and eject the disk image.
+2. Open AniVault, choose a folder and select **Scan only**. The optional [sample library](https://github.com/locky201212/AniVault/releases/download/v0.6.2/AniVault-Sample.zip) contains two short clips with test tones and subtitles.
+3. Select an episode in Library. Compatible MP4 files play through macOS. MKV playback requires a separate installation of [VLC 3 for Apple silicon](https://www.videolan.org/vlc/download-macosx.html).
+
+This beta is locally signed and has no Apple notarisation. macOS may block it. Keep security protections enabled and consult [Apple’s guidance](https://support.apple.com/en-au/102445) if a warning appears.
 
 <details>
-<summary>What happens to my files and watch history?</summary>
+<summary>Local storage, network access and file safety</summary>
 
-Your history, ratings and bookmarks stay on your Mac. Matching is optional. It sends title searches and catalogue IDs to Tenrai and can fetch artwork from MyAnimeList. AniVault saves results locally for reuse.
+Watch history, ratings and bookmarks stay on the Mac. Optional MyAnimeList matching sends title searches and catalogue IDs to Tenrai and can fetch artwork from MyAnimeList. AniVault caches results locally.
 
-Organise can move files. Deleting a series can send a whole folder to the Trash. Review the listed paths and keep a backup before making changes.
+Organising files can change their location. Deleting a series can send an entire folder to the Trash. Review the listed paths and keep a backup before making changes.
 
 </details>
 
-## How does it fit your collection?
+## Feedback and updates
 
-Use AniVault for your next few episodes. If you find yourself going back to Finder, I’d love to know what you were looking for.
+[Suggest a feature](https://github.com/locky201212/AniVault/issues/new?title=%5BFeedback%5D+&body=What+were+you+trying+to+do%3F%0A%0AWhat+worked+well%2C+or+what+would+you+change%3F%0A%0A%0AThis+is+public.+Please+remove+private+paths%2C+names+and+personal+information.) · [Report a bug](https://github.com/locky201212/AniVault/issues/new?title=%5B0.6.2%5D+&body=What+happened%2C+and+what+did+you+expect%3F%0A%0ASteps+to+reproduce%0A1.+%0A2.+%0A%0AMac+chip+and+macOS+version%0A%0AFile+type+and+VLC+version+%28if+relevant%29%0A%0AExact+error+message+%28if+any%29%0A%0A%0AThis+is+public.+Please+remove+private+paths%2C+names+and+personal+information.) · [Browse releases](https://github.com/locky201212/AniVault/releases)
 
-[Share an idea](https://github.com/locky201212/AniVault/issues/new?title=%5BFeedback%5D+&body=What+were+you+trying+to+do%3F%0A%0AWhat+worked+well%2C+or+what+would+you+change%3F%0A%0A%0AThis+is+public.+Please+remove+private+paths%2C+names+and+personal+information.) · [Report a problem](https://github.com/locky201212/AniVault/issues/new?title=%5B0.6.2%5D+&body=What+happened%2C+and+what+did+you+expect%3F%0A%0ASteps+to+reproduce%0A1.+%0A2.+%0A%0AMac+chip+and+macOS+version%0A%0AFile+type+and+VLC+version+%28if+relevant%29%0A%0AExact+error+message+%28if+any%29%0A%0A%0AThis+is+public.+Please+remove+private+paths%2C+names+and+personal+information.) · [See what others have suggested](https://github.com/locky201212/AniVault/issues)
-
-GitHub feedback is public. Please leave out personal file paths and private library details.
+GitHub issues are public. Remove names, private file paths and personal details from reports. Check Releases for updates to this beta.
